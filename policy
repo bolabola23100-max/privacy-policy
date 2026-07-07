@@ -1,20 +1,73 @@
 index.html
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Privacy Policy - MB Music Player</title>
 </head>
 <body>
-    <h1>Privacy Policy</h1>
-    <p>This privacy policy applies to the MB Music app for mobile devices, together with any related services operated by Bola and Mohamed.</p>
 
-    <h2>Information Collection and Use</h2>
-    <p>The Application collects information when you download and use it, including device IP address, pages visited, time spent, and mobile operating system.</p>
+    <h1>Privacy Policy</h1>
+
+    <p><strong>Effective Date:</strong> July 7, 2026</p>
+
+    <p>
+        MB Music Player ("the App") respects your privacy. This Privacy Policy explains
+        how the App handles your information.
+    </p>
+
+    <h2>Information Collection</h2>
+
+    <p>
+        MB Music Player does not collect, store, transmit, or share any personal or
+        sensitive user information.
+    </p>
+
+    <h2>Device Permissions</h2>
+
+    <p>
+        The App requests permission to access audio files stored on your device only to
+        display and play your local music. Your music files remain on your device and
+        are never uploaded or shared.
+    </p>
+
+    <h2>Data Sharing</h2>
+
+    <p>
+        MB Music Player does not sell, share, or transfer your personal information to
+        any third party.
+    </p>
+
+    <h2>Data Security</h2>
+
+    <p>
+        Since the App does not collect or store personal information, no personal user
+        data is transmitted to our servers.
+    </p>
+
+    <h2>Children's Privacy</h2>
+
+    <p>
+        MB Music Player does not knowingly collect personal information from children.
+    </p>
+
+    <h2>Changes to This Privacy Policy</h2>
+
+    <p>
+        We may update this Privacy Policy from time to time. Any changes will be posted
+        on this page with an updated effective date.
+    </p>
 
     <h2>Contact Us</h2>
-    <p>If you have any questions, contact us at: bolaa3100@gmail.com</p>
 
-    <p>This privacy policy is effective as of 2026-06-17</p>
+    <p>
+        If you have any questions about this Privacy Policy, please contact us at:
+    </p>
+
+    <p>
+        <strong>Email:</strong> bolaa3100@gmail.com
+    </p>
+
 </body>
 </html>
